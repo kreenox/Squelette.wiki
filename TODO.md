@@ -4,7 +4,7 @@ la liste des choses a faire :
 
 **30/06/2016** _faire en sorte que les horloges soient dans un Thread_ **01/07/2016**
 
-**30/06/2016** recuperer les resusltats des flags et le mettre dans le mot d'état du processeur
+**30/06/2016** _recuperer les resusltats des flags et le mettre dans le mot d'état du processeur_ **30/06/2016**
 
 **30/06/2016** mettre en place l'organisation du mot d'état
 
