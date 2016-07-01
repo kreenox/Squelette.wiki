@@ -2,7 +2,7 @@ la liste des choses a faire :
 * en premier la date d'ajout de l'entré
 * en dernier la date de résolution
 
-**30/06/2016** faire en sorte que les horloges soient dans un Thread
+**30/06/2016** _faire en sorte que les horloges soient dans un Thread_ **01/07/2016**
 
 **30/06/2016** recuperer les resusltats des flags et le mettre dans le mot d'état du processeur
 
