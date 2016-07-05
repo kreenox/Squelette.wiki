@@ -2,6 +2,8 @@ la liste des choses a faire :
 * en premier la date d'ajout de l'entré
 * en dernier la date de résolution
 
+**05/07/2016** revoir les appels de bus interne au sequenceur
+
 **01/07/2016** coder l'arret de la machine
 
 **01/07/2016** coder le micro programme des interruptions
