@@ -8,7 +8,7 @@ la liste des choses a faire :
 
 **01/07/2016** coder l'arret de la machine
 
-**01/07/2016** _coder le micro programme des interruptions_ _annulé_ **12/07/2016**
+**01/07/2016** _coder le micro programme des interruptions_ **annulé** **12/07/2016**
 
 **30/06/2016** _faire en sorte que les horloges soient dans un Thread_ **01/07/2016**
 
