@@ -2,11 +2,11 @@ la liste des choses a faire :
 * en premier la date d'ajout de l'entré
 * en dernier la date de résolution
 
-**12/07/2016** penser a gerer les états des bus
+**12/07/2016** _penser a gerer les états des bus_ **20/07/2016**
 
-**05/07/2016** revoir les appels de bus interne au sequenceur
+**05/07/2016** _revoir les appels de bus interne au sequenceur_ **annulé** **12/07/2016**
 
-**01/07/2016** coder l'arret de la machine
+**01/07/2016** _coder l'arret de la machine_ **annulé** **12/07/2016**
 
 **01/07/2016** _coder le micro programme des interruptions_ **annulé** **12/07/2016**
 
